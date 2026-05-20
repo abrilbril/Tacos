@@ -1,0 +1,6 @@
+{
+  "name": "Taquería Cat-Cos",
+  "description": "Consola de administración para la taquería Cat-Cos con inicio de sesión guardado en Google Sheets, menú interactivo de tacos, cobro detallado de pedidos por tipo de pago, generador de tickets e inspección de esquemas relacionales PK/FK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
